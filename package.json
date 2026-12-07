@@ -1,0 +1,17 @@
+{
+  "name": "india-msme-startup-tools",
+  "version": "1.0.0",
+  "description": "MSME classification (Udyam), PMEGP subsidy estimate and DPIIT startup-recognition check for India, as dependency-free JavaScript.",
+  "type": "module",
+  "exports": {
+    "./msme-classification": "./src/msme-classification.js",
+    "./pmegp": "./src/pmegp.js",
+    "./dpiit-eligibility": "./src/dpiit-eligibility.js"
+  },
+  "files": ["src", "README.md", "LICENSE"],
+  "scripts": { "test": "node --test" },
+  "keywords": ["india", "msme", "udyam", "pmegp", "dpiit", "startup-india", "digital-public-good"],
+  "author": "Trustngo Projects and Innovations",
+  "license": "MIT",
+  "engines": { "node": ">=18" }
+}
