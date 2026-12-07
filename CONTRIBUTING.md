@@ -7,7 +7,7 @@ Thank you for helping. Corrections and translations are especially welcome.
 Every rule in `src/` must point to a government notification, gazette or published scheme guideline. When you propose a change:
 
 1. Cite the section, rule or notification and its date.
-2. Add or change a test in `the matching file in `test/`` that fails before your change and passes after it.
+2. Add or change a test in the matching file in `test/` that fails before your change and passes after it.
 3. Run `node --test`; all tests must pass.
 
 If a rule changes, open an issue with a link to the official notification (Ministry of MSME, KVIC or DPIIT).
